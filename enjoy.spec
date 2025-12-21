@@ -9,6 +9,11 @@ Group:		Graphical desktop/Enlightenment
 Url:		https://enlightenment.org/
 Source0: 	%{name}-%{gitdate}.tar.gz
 Source100:	%{name}.rpmlintrc
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	edje
 BuildRequires:	elementary
 BuildRequires:	embryo
