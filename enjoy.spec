@@ -3,7 +3,7 @@
 Summary:	Music player for Enlightenment
 Name:		enjoy
 Version:	0.1.0
-Release:	1.%{gitdate}.2
+Release:	1.%{gitdate}.3
 License:	LGPLv3+
 Group:		Graphical desktop/Enlightenment
 Url:		https://enlightenment.org/
